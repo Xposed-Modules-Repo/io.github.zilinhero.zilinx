@@ -1,6 +1,7 @@
 # ZilinX
 
 A lightweight modern Xposed module that makes 2× the default video playback speed in X (Twitter), while preserving native manual speed controls.
+[![Telegram](https://img.shields.io/badge/Telegram-Join%20Group-26A5E4?logo=telegram&logoColor=white)](https://t.me/+nNqW6cubF4QxYjUx)
 
 ## Features
 
@@ -21,6 +22,19 @@ Other X versions are not guaranteed to work. Obfuscated hook targets can change 
 ## Installation
 
 Install the signed APK, enable ZilinX in Vector, select only X as its scope, disable conflicting speed modules, and force-stop and reopen X. To restore default X behavior, disable ZilinX and restart X.
+
+## Community & Support
+
+Join our Telegram group for:
+
+- Bug reports and troubleshooting
+- Compatibility feedback
+- Module updates and announcements
+- Feature discussions
+
+**[Join the Telegram Group](https://t.me/+nNqW6cubF4QxYjUx)**
+
+欢迎加入 Telegram 交流群，反馈使用问题、交流兼容性情况及获取模块更新消息。
 
 ---
 
